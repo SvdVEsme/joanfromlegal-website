@@ -1,10 +1,12 @@
 # Joan from Legal — landing page (beta)
 
-A single static page. No build step, no dependencies.
+A single static page. No build step, no dependencies, and no requests to other sites.
 
 ```
 index.html            the home page (styles and scripts are inline)
 assets/joan-logo.svg  logo, also used as the browser-tab icon
+assets/fonts.css      the fonts, served from this site rather than from Google
+assets/fonts/         font files (latin + latin-ext) and their licences (SIL OFL)
 CNAME                 the custom domain for GitHub Pages
 ```
 
@@ -17,7 +19,3 @@ https://www.joanfromlegal.com. A push to `main` publishes it within a minute or 
   `joanfromlegal.com` has A records for GitHub Pages (185.199.108.153, .109.153,
   .110.153, .111.153), which redirect to www.
 - `app.joanfromlegal.com` is the app, hosted separately on Google Cloud.
-
-## Before launch
-- The "around 60% less time per review" figure (1.3) comes from early tests; update it after the pilot.
-- The hero demo uses fictitious content (Northwind, Fabrikam, Contoso).
